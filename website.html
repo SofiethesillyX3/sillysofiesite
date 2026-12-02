@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sofie's Website</title>
+    <link rel="icon" href="https://pixelsafari.neocities.org/favicon/animals/cat/cat21.gif">
+
+    <style>
+        @font-face {
+            font-family: "Fredella";
+            src: url("/Fonts/Fredella.otf") format("opentype");
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url("https://decomail.space/bg/black/50.gif");
+            background-size: 150px;
+            margin: 0;
+            font-family: "Fredella", sans-serif;
+        }
+
+        #container, header, #left, #right, main, footer {
+            border: 2px solid white;
+            padding: 10px;
+        }
+
+        #container {
+            background-image: url("https://decomail.space/bg/purple/324.jpg");
+            background-size: 100px;
+            max-width: 700px;
+            width: calc(100% - 20px);
+            margin: 20px auto;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background-image: url("https://i.pinimg.com/originals/db/b8/53/dbb853138606c02f103ed63bc64a8139.gif");
+            background-position: center;
+            background-size: cover;
+            min-height: 100px;
+            text-align: center;
+        }
+
+        #content {
+            display: flex;
+            align-items: stretch;
+            gap: 10px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        #left, #right {
+            width: 150px;
+            flex-shrink: 0;
+            min-width: 0;
+            overflow-wrap: anywhere;
+            text-align: left;
+        }
+
+        #left h2 {
+            color: greenyellow;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        #left p, #right p {
+            overflow-wrap: anywhere;
+        }
+
+        /* Setinhas GIF somente na lista Navigate */
+        #left ul {
+            padding-left: 20px;
+            list-style: url("https://file.garden/Ze88s1ucmRDZDhMX/pixels/222.gif");
+        }
+
+        /* Bolinhas comuns somente na lista Likes */
+        main ul {
+            padding-left: 20px;
+            list-style: disc;
+        }
+
+        #left li, #right li {
+            margin-bottom: 8px;
+        }
+
+        #left a, #right a {
+            color: greenyellow;
+            overflow-wrap: anywhere;
+        }
+
+        main {
+            flex: 1;
+            min-width: 0;
+        }
+
+        main img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        b {
+            color: greenyellow;
+        }
+
+        footer {
+            margin-top: 10px;
+            background-color: rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        .footer-gifs {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .footer-gifs img {
+            width: 88px;
+            height: auto;
+            image-rendering: pixelated;
+        }
+
+        @media (max-width: 600px) {
+            #content {
+                flex-direction: column;
+            }
+
+            #left, #right, main {
+                width: 100%;
+            }
+
+            .footer-gifs img {
+                width: 70px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+
+        <header>
+            <h1></h1>
+        </header>
+
+        <div id="content">
+
+            <div id="left">
+                <h2>Navigate</h2>
+
+                <!-- ESCREVA SEU TEXTO AQUI -->
+                <p>Welcome to my website!</p>
+
+                <ul>
+                    <li><a href="#about">Meet me</a></li>
+                    <li><a href="#links">Links</a></li>
+                    <li><a href="#poems">Poems</a></li>
+                    <li><a href="#credits">Credits</a></li>
+                </ul>
+
+                <p>My little corner of the internet ♡</p>
+            </div>
+
+            <main>
+                <img src="https://pixelsafari.neocities.org/dividers/blackmirror.gif"
+                     alt="Black divider">
+
+                <p>
+                    <img src="https://file.garden/Ze88s1ucmRDZDhMX/pixels/222.gif"
+                         alt="Pixel art">
+                    Hi! I'm <b>Sofie</b>, this is my personal website!
+                </p>
+
+                <p id="about">About me: I like writing poems and making art</p>
+
+                <p>Likes</p>
+
+                <ul>
+                    <li>Wolverine</li>
+                    <li>Comics (Marvel, DC and others)</li>
+                    <li>Godzilla</li>
+                    <li>Drawing and Editing</li>
+                </ul>
+            </main>
+
+            <div id="right">
+                <h2>Right sidebar</h2>
+                <p>Warning! I will be writing about sensitive topics or personal matters from my own life, so if thats not for you, please dont read.!</p>
+            </div>
+
+        </div>
+
+        <footer>
+            <div class="footer-gifs">
+                <img src="https://i.pinimg.com/originals/0d/bd/3c/0dbd3ca0b6ca0d95d26e2aa2fba94969.gif"
+                     alt="GIF decorativo">
+
+                <img src="https://pixelsafari.neocities.org/stamps/more/fnaf.gif"
+                     alt="GIF decorativo">
+
+                <img src="https://pixelsafari.neocities.org/stamps/spongebob.gif"
+                     alt="GIF decorativo">
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
